@@ -97,8 +97,6 @@
         // Download Resume Button
         document.getElementById('downloadResume').addEventListener('click', function(e) {
             e.preventDefault();
-            // Alert user to replace with actual resume file
-            alert('Please replace this with your actual resume file path.\n\nExample: this.href = "path/to/your-resume.pdf"');
             // Uncomment below and add your resume file path
-            // window.open('your-resume.pdf', '_blank');
+             window.open('resume/ResumeJayanthan.pdf', '_blank');
         });
