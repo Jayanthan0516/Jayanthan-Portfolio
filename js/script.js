@@ -98,5 +98,5 @@
         document.getElementById('downloadResume').addEventListener('click', function(e) {
             e.preventDefault();
             // Uncomment below and add your resume file path
-             window.open('resume/Jayanthan_SP_Resume.pdf', '_blank');
+             window.open('resume/JayanthanResume.pdf', '_blank');
         });
